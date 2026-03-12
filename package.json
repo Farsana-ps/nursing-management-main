@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@material-ui/core": "^4.12.4",
+    "card-validator": "^10.0.2",
+    "react-credit-cards-2": "^1.0.3"
+  }
+}
